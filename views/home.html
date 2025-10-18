@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MLUE TECH - Dashboard</title>
+  <link rel="stylesheet" href="/dash.css">
+  <style>
+    /* Notification Styles */
+    .notification {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background-color: #094b91; /* blue */
+      color: white;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateY(-20px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+      z-index: 1000;
+    }
+    .notification.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>MLUE TECH</h2>
+    <ul>
+      <li><a href="#">Dashboard</a></li>
+      <li><a href="#">Projects</a></li>
+      <li><a href="#">AI Tools</a></li>
+      <li><a href="#">Developers</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="/logout">Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+    <header>
+      <h1>Welcome to MLUE TECH Dashboard</h1>
+      <p>Explore the future of technology </p>
+      <p>Innovations & Development</p>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Artificial Intelligence</h3>
+        <p>Stay updated with the latest in AI and machine learning.</p>
+      </div>
+      <div class="card">
+        <h3>Web Development</h3>
+        <p>Discover modern tools and frameworks powering the web.</p>
+      </div>
+      <div class="card">
+        <h3>Cybersecurity</h3>
+        <p>Learn about ethical hacking, OSINT, and digital defense.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud Computing</h3>
+        <p>Explore cloud infrastructure and DevOps practices.</p>
+      </div>
+      <div class="card">
+        <h3>Embedded Systems</h3>
+        <p>Learn on how to configure the Hardwares with softwares.</p>
+      </div>
+      <div class="card">
+        <h3>Graphics & Designing</h3>
+        <p>Learn and explore on the Designing carrier.</p>
+      </div>
+      <div class="card">
+        <h3>Mobile Application</h3>
+        <p>Learn on Mobile App Development.</p>
+      </div>
+      <div class="card">
+        <h3>Desktop Application</h3>
+        <p>Learn on Desktop App Development.</p>
+      </div>
+    </section>
+  </div>
+  <marquee direction="left">Mlue tech | Development & Innovations | Developed By | David F Mwakajonga | Stephen H Chibwaye | Gwamaka A Mwakabuta |Mlue Foundation</marquee>
+
+  <!-- Notification -->
+  <div class="notification" id="notify">
+   Logged in successfully 
+  </div>
+
+  <script>
+    // Show notification when page loads
+    window.addEventListener("load", () => {
+      const notify = document.getElementById("notify");
+      notify.classList.add("show");
+
+      // Hide after 3s
+      setTimeout(() => {
+        notify.classList.remove("show");
+      }, 3000);
+    });
+  </script>
+</body>
+</html>

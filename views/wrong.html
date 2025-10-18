@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <form action="/login" method="post">
+            <h1>LOGIN</h1>
+            <label for="Email">Email: </label>
+            <input type="email" name="email" placeholder="example@gmail.com........" required autocomplete="off">
+            <label for="Password">Password: </label>
+            <input type="password" name="password" placeholder="******************" required >
+            <button type="submit" class="btn">LOGIN</button>
+            <p>don't have an account?<a href="/signup">signup</a></p>
+            <div class="cre">
+                <p>wrong credentials</p>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

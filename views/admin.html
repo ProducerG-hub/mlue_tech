@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MLUE TECH - Admin Dashboard</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>ADMIN PANEL</h2>
+    <ul>
+      <li><a href="#" class="active">Dashboard</a></li>
+      <li><a href="/add-user">Manage Users</a></li>
+      <li><a href="#">Analytics</a></li>
+      <li><a href="#">System Logs</a></li>
+      <li><a href="#">Settings</a></li>
+      <li><a href="/logout">Logout</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <header>
+      <h1>Welcome Admin 👑</h1>
+      <div class="admin-info">
+        <img src="https://i.pravatar.cc/100" alt="Admin" />
+        <span>MLUE FOUNDATION</span>
+      </div>
+    </header>
+
+    <section class="cards">
+      <div class="card">
+        <a href="/users">
+        <h3>Users</h3>
+        </a>
+        <p>Manage registered users and roles in the system.</p>
+        
+      </div>
+
+      <div class="card">
+        <h3>Sales Reports</h3>
+        <p>Track income, expenses, and transactions efficiently.</p>
+      </div>
+
+      <div class="card">
+        <h3>System Activity</h3>
+        <p>View login attempts, updates, and maintenance logs.</p>
+      </div>
+
+      <div class="card">
+        <h3>Configurations</h3>
+        <p>Control and customize system settings and access.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Notification -->
+  <div class="notification" id="notify">
+    Logged in successfully ✅
+  </div>
+
+  <script>
+    // Show notification for 3 seconds
+    window.addEventListener("load", () => {
+      const notify = document.getElementById("notify");
+      notify.classList.add("show");
+      setTimeout(() => {
+        notify.classList.remove("show");
+      }, 3000);
+    });
+  </script>
+</body>
+</html>

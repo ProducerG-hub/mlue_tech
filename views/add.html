@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add User</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Add New User</h2>
+    <form action="/add-user" method="post">
+      <label>Username:</label>
+      <input type="text" name="username" required autocomplete="off">
+
+      <label>Email:</label>
+      <input type="email" name="email" required autocomplete="off">
+
+      <label>Password:</label>
+      <input type="password" name="password" required>
+
+      <label>Role:</label>
+      <select name="roles">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select>
+
+      <button type="submit" class="btn">Add User</button>
+    </form>
+    <p><a href="/admin">← Back to Dashboard</a></p>
+  </div>
+</body>
+</html>
